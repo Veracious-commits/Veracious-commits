@@ -51,7 +51,7 @@ An idea in development to detect potential scams across SMS, WhatsApp messages, 
 
 `Python` `NLP` `Machine Learning` `Security`
 
-[↗ Explore the repository](https://github.com/Veracious-commits/scam-shield-)
+[↗ Explore the repository](https://github.com/Veracious-commits/scam-shield)
 
 </td>
 </tr>
